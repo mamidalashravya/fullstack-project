@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #F8FAFC;
+    height: 70px;
+    width: 100%;
+    position: fixed;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-section {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+}
+.logo-icon {
+    height: 43px;
+    width: 43px;
+    margin-left: 100px;
+}
+
+.logo-name {
+    color: #F7931E;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    margin-right: 100px;
+}
+
+.nav-links li {
+  margin-left: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+}
+
+.home-link {
+  color: orange;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.cart-link {
+  color: black;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.logout-btn {
+    height: 32px;
+    width: 73px;
+    background-color: #F7931E;
+    color: #ffffff;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.menu-icon {
+  display: none;
+  font-size: 25px;
+  cursor: pointer;
+  background-color: #F8FAFC;
+  flex-direction: column;
+  width: 200px;
+  display: none;
+}
+
+
+

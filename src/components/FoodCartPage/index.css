@@ -1,0 +1,48 @@
+.empty-cart {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 100vh;
+    width: 100%;
+    gap: 15px;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 15px;
+}
+
+.cooking-icon {
+    height: 360px;
+    width: 360px;
+}
+
+.cart-head {
+    color: #1E293B;
+    font-size: 32px;
+    font-weight: 500;
+}
+
+.cart-para {
+    color: #64748B;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.cart-btn {
+    height: 32px;
+    width: 93px;
+    background-color: #F7931E;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 500;
+    text-align: center;
+    border-width: 0px;
+    border-radius: 8px;
+}
