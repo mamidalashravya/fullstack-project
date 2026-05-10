@@ -8,7 +8,6 @@ const Home = () => {
   return (
     <div className="main-content">
       <img src={homeIcon} className="home-icon" alt="home" />
-      
       <div className="mid-content">
         <div className="main-body">
           <h1 className="home-head">Popular Restuarants </h1>
@@ -17,9 +16,7 @@ const Home = () => {
         <div className="sortby-content">
           <p className="select">Sort by Lowest</p>
           <img src={lowestIcon} className="lowest-icon" alt="lowest" />
-
         </div>
-
       </div>
       <hr className="line" />
 
@@ -38,6 +35,7 @@ const Home = () => {
         </div>
         
       </div>
+      
 
 
 

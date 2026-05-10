@@ -1,5 +1,4 @@
 .footer-container {
-    height: 424px;
     background-color: #0F172A;
     display: flex;
     flex-direction: column;
@@ -7,6 +6,8 @@
     justify-content: center;
     text-align: center;
     margin-top: 50px;
+    height: 50vh;
+    width: 100%;
 
 }
 

@@ -1,200 +1,224 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 .main-content {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    height: 100vh;
-    width: 100%;
-    gap: 30px;
-    padding: 120px;
-    padding-top: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+  padding: 120px 100px 60px;
+  gap: 30px;
 }
+
 .home-icon {
-    height: 320px;
-    width: 100%;
-    border-radius: 8px;
+  height: 320px;
+  width: 100%;
+  border-radius: 8px;
+  object-fit: cover;
 }
+
 .mid-content {
-    width: 100%;
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
 }
+
 .main-body {
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: flex-start;
-    text-align: start;
-   
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  text-align: start;
 }
 
 .home-head {
-    font-size: 32px;
-    font-weight: 700;
-    color: #183B56;
+  font-size: 32px;
+  font-weight: 700;
+  color: #183b56;
 }
 
 .home-para {
-    font-size: 15px;
-    font-weight: 500;
-    color: #64748B;
-    padding-top: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #64748b;
+  padding-top: 8px;
 }
 
 .sortby-content {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    gap: 5px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 5px;
 }
 
-.line {
-    background-color: #CBD2D9;
-    height: 1px;
-    width: 100%;
-}
-
-.break {
-    display: none;
+.select {
+  font-size: 14px;
+  font-weight: 500;
+  color: #334155;
 }
 
 .sort-icon {
-    height: 24px;
-    width: 24px;
+  height: 24px;
+  width: 24px;
 }
+
 .lowest-icon {
-    height: 24px;
-    width: 24px;
+  height: 24px;
+  width: 24px;
+}
+
+.line {
+  background-color: #cbd2d9;
+  height: 1px;
+  width: 100%;
+  border: none;
+}
+
+.break {
+  display: none;
 }
 
 .mainbody-section {
-    display: flex;
-    flex-direction: row;
-    align-items: flex-start;
-    justify-content: center;
-    gap: 80px;
-    margin-top: 40px;
-
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: 40px;
+  width: 100%;
+  margin-top: 10px;
 }
 
 .fast-food {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    width: 320px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  width: 320px;
 }
 
 .food-icons {
-    height: 100px;
-    width: 160px;
-    border-radius: 8px;
+  height: 100px;
+  width: 160px;
+  border-radius: 8px;
+  object-fit: cover;
+  flex-shrink: 0;
 }
 
 .food-information {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    margin-left: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-left: 20px;
 }
 
 .food-head {
-    color: #334155;
-    font-size: 18px;
-    font-weight: 700;
+  color: #334155;
+  font-size: 18px;
+  font-weight: 700;
 }
 
 .food-para {
-    color: #64748B;
-    font-size: 14px;
-    font-weight: 400;
-    padding-top: 5px;
-
+  color: #64748b;
+  font-size: 14px;
+  font-weight: 400;
+  padding-top: 5px;
 }
 
 .food-para1 {
-    color: #1E293B;
-    font-size: 14px;
-    font-weight: 700;
-    padding-top: 5px;
+  color: #1e293b;
+  font-size: 14px;
+  font-weight: 700;
+  padding-top: 5px;
 }
 
 .rating {
-    color: #64748B;
-    font-size: 12px;
-    font-weight: 400;   
-    padding-top: 5px;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 400;
+  padding-top: 5px;
 }
 
-
-
-
-
-
-
-
-
+/* ── Tablet (≤ 768px) ───────────────────────────── */
 @media (max-width: 768px) {
-    .home-icon {
-        height: 188px;
-        width: 414px;
-    }
+  .main-content {
+    padding: 90px 24px 40px;
+    gap: 20px;
+    align-items: flex-start;
+  }
 
-    .main-body {
-        align-items: flex-start;
-        margin-left: 24px;
-        margin-top: 24px;
-    }
+  .home-icon {
+    height: 188px;
+    width: 100%;
+  }
 
-    .select {
-        display: flex;
-        flex-direction: column;
-        align-items: flex-start;
-        margin-left: 24px;
-        margin-top: 12px;
-    }
+  .mid-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
 
-    .sort-container {
-        display: flex;
-        align-items: center;
-        gap: 5px;
-        padding-top: 16px;
+  .main-body {
+    align-items: flex-start;
+  }
 
-    }
+  .home-head {
+    font-size: 24px;
+  }
 
-    .home-head {
-        font-size: 24px;
-    }
+  .home-para {
+    font-size: 12px;
+    padding-top: 8px;
+    text-align: left;
+  }
 
-    .home-para {
-        font-size: 12px;
-        font-weight: 500;
-        padding-top: 8px;
-        white-space: nowrap;
-        text-align: left;
-    }
+  .break {
+    display: block;
+  }
 
-    .break {
-        display: block;
-    }
+  .sortby-content {
+    padding-top: 4px;
+  }
 
-    .line {
-        width: 414px;
-        margin-left: 24px;
-        margin-right: 24px;
-    }
+  .line {
+    width: 100%;
+  }
 
-    .mainbody-section {
-        display: flex;
-        flex-direction: column;
-        align-items: flex-start;
-        justify-content: center;
-        gap: 20px;
-        margin-left: 24px;
+  .mainbody-section {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    margin-top: 0;
+  }
 
+  .fast-food {
+    width: 100%;
+  }
 }
-    
 
+/* ── Mobile (≤ 480px) ───────────────────────────── */
+@media (max-width: 480px) {
+  .main-content {
+    padding: 85px 16px 32px;
+  }
+
+  .food-icons {
+    height: 80px;
+    width: 120px;
+  }
+
+  .food-head {
+    font-size: 16px;
+  }
+
+  .food-para,
+  .food-para1 {
+    font-size: 13px;
+  }
 }
